@@ -1,0 +1,40 @@
+{
+  "name": "mcp-status-bar",
+  "displayName": "MCP Status Bar",
+  "description": "Shows MCP server status in the status bar",
+  "version": "0.0.1",
+  "publisher": "ajascha",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ajascha/mcp-status-bar"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "mcp-status.openSettings",
+        "title": "Open MCP Settings"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  }
+}

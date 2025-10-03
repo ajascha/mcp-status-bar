@@ -1,0 +1,22 @@
+# Build output
+out/
+*.vsix
+
+# Dependencies
+node_modules/
+
+# Testing
+.vscode-test/
+.vscode-test-web/
+
+# Editor
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
